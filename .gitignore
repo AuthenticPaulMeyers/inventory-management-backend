@@ -41,6 +41,12 @@ build/Release
 node_modules/
 jspm_packages/
 
+# Local database files and editor metadata
+*.sqlite
+*.sqlite3
+.DS_Store
+.idea/
+
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
 
